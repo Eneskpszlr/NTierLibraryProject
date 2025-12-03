@@ -1,0 +1,18 @@
+# Ignore build outputs
+bin/
+obj/
+
+# Ignore Visual Studio folder
+.vs/
+
+# Ignore user settings
+*.user
+*.suo
+
+# Ignore temporary files
+*.tmp
+*.log
+*.cache
+
+# Ignore environment-specific configs
+appsettings.Development.json
